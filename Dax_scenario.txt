@@ -1,0 +1,29 @@
+1. Calculate the total sales amount from all orders.
+
+2. Calculate the total profit generated from all orders.
+
+3. Find the average sales amount per order.
+
+4. Count the total number of records in the dataset.
+
+5. Count the total number of Order IDs.
+
+6. Find the number of unique products available in the dataset.
+
+7. Identify the highest sales amount from all orders.
+
+8. Identify the lowest sales amount from all orders.
+
+9. Calculate the total quantity of products sold.
+
+10. Find the average unit price of all products.
+
+11. Create a condition to display "High Sales" when sales are greater than 10,000; otherwise display "Low Sales".
+
+12. Calculate the profit margin as a percentage of total sales.
+
+13. Calculate the total cost of all orders.
+
+14. Count the number of orders belonging to the Electronics category.
+
+15. Calculate the total sales generated from the East region.
