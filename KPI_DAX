@@ -1,0 +1,43 @@
+Scenario-Based DAX Questions – KPI Creation Using DAX Measures
+Dataset: Product Sales Dataset
+Task: Create KPI measures in Power BI to help management monitor business performance.
+1. Sales Target Achievement KPI
+A company has set a monthly sales target of ₹5,00,000. Management wants to monitor actual sales against the target.
+
+Question: Create DAX measures to calculate:
+- Total Sales
+- Sales Target
+- Target Achievement Percentage
+- KPI status (Achieved / Not Achieved)
+2. Profit Performance KPI
+Management wants to check whether the company is maintaining a minimum profit margin of 20%.
+
+Question: Create DAX measures to calculate:
+- Total Profit
+- Total Revenue
+- Profit Margin %
+- KPI status based on the 20% target.
+3. Customer Retention KPI
+The company wants to monitor how many customers are returning for repeat purchases.
+
+Question: Create DAX measures to calculate:
+- Total Customers
+- Repeat Customers
+- Customer Retention Percentage
+- KPI status based on a 60% retention target.
+4. Average Order Value KPI
+The sales manager wants to maintain an average order value above ₹2,000.
+
+Question: Create DAX measures to calculate:
+- Total Revenue
+- Total Orders
+- Average Order Value (AOV)
+- KPI status (Good / Poor).
+5. Sales Growth KPI
+Management wants to achieve at least 15% sales growth compared to the previous year.
+
+Question: Create DAX measures to calculate:
+- Current Year Sales
+- Previous Year Sales
+- Sales Growth %
+- KPI status based on the 15% growth target.
