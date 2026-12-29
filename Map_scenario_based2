@@ -1,0 +1,23 @@
+Intermediate-Level Scenario-Based Questions
+Dataset:USA Bike Sales Dataset
+Topic:Map Visualizations
+
+1. A regional sales manager wants to identify the top-performing state based on total sales. How can you visualize the sales distribution across different USA states?
+
+2.  Management wants to identify states generating higher and lower profits to plan future business investments. Which states perform best?
+
+3. A bike manufacturer wants to identify cities with higher product demand and compare their sales quantities using different bubble sizes. How can this be visualized?
+
+4.  A marketing manager wants to analyze which product category generates the highest sales across different USA locations. How can the company visualize this information?
+
+5.  A marketing team wants to identify which age group contributes more to bike purchases across different cities. How can geographical customer purchasing activity be analyzed?
+
+6.  A business analyst wants to compare Online, Retail Store and Dealer sales across different geographical locations. Which locations contribute the most to each sales channel?
+
+7.  A logistics manager wants to identify which cities have higher demand for Express, Standard and Same Day delivery services. How can this be analyzed geographically?
+
+8.  An operations manager wants to identify geographical locations with more Delivered, Returned, Cancelled and Shipped orders. How can this information be visualized?
+
+9.  A sales director wants to identify which customer segment generates more business across different states. How can Consumer, Corporate and Home Office sales be compared geographically?
+
+10.  A company wants to identify cities with high sales but comparatively low profits to investigate discount strategies and business performance. How can these locations be identified using map visualizations?
