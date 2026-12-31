@@ -1,0 +1,29 @@
+1. Create a Table displaying Order ID, Customer Name, Category, Sales and Profit.
+
+2. Create a Table displaying Product Name, Sub-Category, Quantity, Discount and Sales.
+
+3. Create a Column Chart to display total Sales by Category.
+
+4. Create a Bar Chart to compare total Profit by Region.
+
+5. Create a Pie Chart to display Sales distribution by Segment.
+
+6. Create a Donut Chart to display total Quantity by Category.
+
+7. Create a Line Chart to analyse monthly Sales using Order Date.
+
+8. Create a Stacked Column Chart to compare Sales by Category and Segment.
+
+9. Create a Clustered Bar Chart to compare Profit by Sub-Category.
+
+10. Create a Map Visual to display Sales by State.
+
+11. Create a Region Slicer to filter the entire dashboard based on Region.
+
+12. Create a Category Slicer to filter visuals based on Category.
+
+13. Create an Order Date Slicer to analyse Sales within a selected date range.
+
+14. Create a Segment Slicer to compare Consumer, Corporate and Home Office.
+
+15. Create a Ship Mode Slicer to analyse Sales and Profit based on different shipping methods.
